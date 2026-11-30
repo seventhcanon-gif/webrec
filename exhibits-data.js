@@ -22,7 +22,7 @@ window.EXHIBITS_DATA = [
   {
     "id": "003",
     "title": "003 新華風骨｜新中式文化美學與互動抽籤",
-    "url": "https://inhuafenggu-official112.mystrikingly.com/contact",
+    "url": "https://inhuafenggu-official112.mystrikingly.com",
     "description": "融匯古典華夏風骨與現代互動設計的美學實驗。以「新中式」意象為基底，結合傳統占卜、籤詩典故與現代心靈對話，讓參觀者在數位抽籤互動中領略古典辭章的哲理與文化自信。每一道靈籤皆為一面映照當下心境的明鏡，在虛實交錯間尋訪內心的安頓之所。",
     "images": [
       "assets/images/exhibit-003-1.svg",
@@ -62,7 +62,7 @@ window.EXHIBITS_DATA = [
   {
     "id": "007",
     "title": "007 墨陣爭鋒｜歷史集換式卡牌遊戲",
-    "url": "https://funny-lily-05e474.netlify.app/",
+    "url": "https://public-url-fe7bb1.netlify.app/",
     "description": "將中國古代歷史戰役與文臣武將轉化為高策略性的集換式卡牌（TCG）遊戲。結合歷史典故、陣法兵略與角色技能設計，使玩家在指尖對弈的「墨陣」中，身歷其境體驗兵戈縱橫的智謀對決與文化魅力。水墨線條躍然紙上，演繹一場智勇兼備的歷史博弈。",
     "images": [
       "assets/images/exhibit-007-1.svg",
